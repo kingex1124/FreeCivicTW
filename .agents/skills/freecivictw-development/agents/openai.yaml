@@ -1,0 +1,4 @@
+interface:
+  display_name: "FreeCivicTW 專案開發"
+  short_description: "延續公民自由課的靜態架構、白話內容、互動介面與部署驗證慣例"
+  default_prompt: "請使用 $freecivictw-development，依本專案既有分層與產品偏好完成這項開發，查核內容並執行合適驗證。"
